@@ -37,11 +37,12 @@ for file in ideavimrc masqconfig tigrc tmux.conf; do
   link "$file" "$HOME/.$file"
 done
 
-# ~/.zshenv で ZDOTDIR を ~/.config/zsh にしている前提
+# zshenv が ZDOTDIR を ~/.config/zsh にするので、残りはそちらに置く
+link zsh/zshenv "$HOME/.zshenv"
 for file in zprofile zshrc; do
   link "zsh/$file" "$HOME/.config/zsh/.$file"
 done
 
-for dir in git nvim peco; do
+for dir in git karabiner mise nvim peco; do
   link "$dir" "$HOME/.config/$dir"
 done

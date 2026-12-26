@@ -6,3 +6,4 @@ vim/temp/*
 !vim/plugged/.gitkeep
 !vim/temp/.gitkeep
 .netrwhist
+karabiner/automatic_backups/

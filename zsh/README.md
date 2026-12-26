@@ -4,6 +4,7 @@
 
 | ファイル | 内容 |
 |---|---|
+| `zshenv` | XDG の各ディレクトリと `ZDOTDIR` の設定 |
 | `zshrc` | 履歴、オプション、環境変数、mise / direnv / SDKMAN、各ファイルの読み込み |
 | `zprofile` | ログイン時の設定（Homebrew の環境変数、JetBrains Toolbox の `PATH`） |
 | `completion.zsh` | 補完 |
@@ -97,19 +98,7 @@ emacs モード（`bindkey -e`）が基本です。
 
 ## セットアップ
 
-`zshrc` は `ZDOTDIR` が設定されている前提です。次のファイルはこのリポジトリに含まれないため、別途用意します。
-
-`~/.zshenv`:
-
-```zsh
-export XDG_CONFIG_HOME=$HOME/.config
-export XDG_CACHE_HOME=$HOME/.cache
-export XDG_DATA_HOME=$HOME/.local/share
-
-export ZDOTDIR=$XDG_CONFIG_HOME/zsh
-```
-
-リポジトリの直下で `make deploy` を実行すると、`zshrc` と `zprofile` が `~/.config/zsh` にリンクされます（他の設定ファイルも同時にリンクされます）。`*.zsh` は `zshrc` がリンク先のディレクトリから読み込むので、リンクは不要です。
+リポジトリの直下で `make deploy` を実行すると、`zshenv` が `~/.zshenv` に、`zshrc` と `zprofile` が `~/.config/zsh` にリンクされます（他の設定ファイルも同時にリンクされます）。`*.zsh` は `zshrc` がリンク先のディレクトリから読み込むので、リンクは不要です。
 
 ```sh
 make deploy

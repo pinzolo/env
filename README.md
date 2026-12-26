@@ -11,7 +11,11 @@ macOS (Apple Silicon) 用の個人設定ファイル（dotfiles）です。実�
    cd ~/Repos/github.com/pinzolo/env
    ```
 
-2. `~/.zshenv` を用意し、必要なツールを入れる（[zsh/README.md](zsh/README.md#セットアップ) を参照）
+2. [Homebrew](https://brew.sh/ja/) を入れ、必要なツールとアプリを一括で入れる
+
+   ```sh
+   brew bundle
+   ```
 
 3. リンクを作る
 
@@ -30,9 +34,12 @@ macOS (Apple Silicon) 用の個人設定ファイル（dotfiles）です。実�
 
 | リポジトリ | リンクを作る場所 | 内容 |
 |---|---|---|
+| `zsh/zshenv` | `~/.zshenv` | XDG の各ディレクトリと `ZDOTDIR` の設定 |
 | `zsh/zshrc` | `~/.config/zsh/.zshrc` | zsh の設定の入口。詳細は [zsh/README.md](zsh/README.md) |
 | `zsh/zprofile` | `~/.config/zsh/.zprofile` | zsh のログイン時の設定 |
 | `git/` | `~/.config/git` | Git のユーザー情報、エイリアス、共通の ignore と attributes |
+| `karabiner/` | `~/.config/karabiner` | Karabiner-Elements のキー変更（Caps Lock → Control、左右 Command → 英数 / かな など） |
+| `mise/` | `~/.config/mise` | mise で入れる node、pnpm、ruby のバージョン |
 | `nvim/` | `~/.config/nvim` | Neovim の基本設定。プラグインは標準の `vim.pack` で管理 |
 | `peco/` | `~/.config/peco` | peco のキー割り当て |
 | `tigrc` | `~/.tigrc` | tig の表示と、rebase / fixup / ブランチ作成のキー割り当て |
@@ -45,6 +52,7 @@ macOS (Apple Silicon) 用の個人設定ファイル（dotfiles）です。実�
 | ファイル | 内容 |
 |---|---|
 | `Makefile` / `deploy.sh` | リンクの作成 |
+| `Brewfile` | Homebrew で入れるツールとアプリの一覧。更新は `brew bundle dump --force --formula --cask` |
 
 ## 設定を変えるとき
 
