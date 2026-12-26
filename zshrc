@@ -22,12 +22,14 @@ setopt list_packed
 setopt ignoreeof
 setopt no_flow_control
 
+# キー割り当てより先に emacs モードにする（EDITOR に vi を含むと vi モードで始まるため）
+bindkey -e
+
 autoload history-search-end
 zle -N history-beginning-search-backward-end history-search-end
 zle -N history-beginning-search-forward-end history-search-end
 bindkey "^P" history-beginning-search-backward-end
 bindkey "^N" history-beginning-search-forward-end
-bindkey -e
 
 if [ "$TERM" = "screen" ]; then
   preexec() {
