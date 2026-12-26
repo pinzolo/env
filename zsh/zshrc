@@ -1,5 +1,5 @@
-# シンボリックリンクの先（リポジトリ）にある zsh/ を読み込む
-zshrc_dir=${${(%):-%x}:A:h}/zsh
+# シンボリックリンクの先（リポジトリの zsh/）にあるファイルを読み込む
+zshrc_dir=${${(%):-%x}:A:h}
 
 source $zshrc_dir/completion.zsh
 source $zshrc_dir/prompt.zsh

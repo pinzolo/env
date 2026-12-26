@@ -4,7 +4,8 @@
 
 | ファイル | 内容 |
 |---|---|
-| `../zshrc` | 履歴、オプション、環境変数、mise / direnv / SDKMAN、各ファイルの読み込み |
+| `zshrc` | 履歴、オプション、環境変数、mise / direnv / SDKMAN、各ファイルの読み込み |
+| `zprofile` | ログイン時の設定（Homebrew の環境変数、JetBrains Toolbox の `PATH`） |
 | `completion.zsh` | 補完 |
 | `prompt.zsh` | プロンプト |
 | `aliases.zsh` | エイリアス |
@@ -108,15 +109,11 @@ export XDG_DATA_HOME=$HOME/.local/share
 export ZDOTDIR=$XDG_CONFIG_HOME/zsh
 ```
 
-`zshrc` と `zprofile` は `$ZDOTDIR` にリンクします。`zsh/` はリンク先から読み込むので、リンクは不要です。
+リポジトリの直下で `make deploy` を実行すると、`zshrc` と `zprofile` が `~/.config/zsh` にリンクされます（他の設定ファイルも同時にリンクされます）。`*.zsh` は `zshrc` がリンク先のディレクトリから読み込むので、リンクは不要です。
 
 ```sh
-mkdir -p ~/.config/zsh
-ln -s "$PWD/zshrc" ~/.config/zsh/.zshrc
-ln -s "$PWD/zprofile" ~/.config/zsh/.zprofile
+make deploy
 ```
-
-（リポジトリの直下で実行）
 
 トークンなどの秘密情報は `$ZDOTDIR/secrets.zsh` に書きます。あれば自動で読み込みます。コミットしないよう、リポジトリの外に置き、`chmod 600` にしておきます。
 
