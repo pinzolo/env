@@ -33,6 +33,7 @@ macOS (Apple Silicon) 用の個人設定ファイル（dotfiles）です。実�
 | `zsh/zshrc` | `~/.config/zsh/.zshrc` | zsh の設定の入口。詳細は [zsh/README.md](zsh/README.md) |
 | `zsh/zprofile` | `~/.config/zsh/.zprofile` | zsh のログイン時の設定 |
 | `git/` | `~/.config/git` | Git のユーザー情報、エイリアス、共通の ignore と attributes |
+| `nvim/` | `~/.config/nvim` | Neovim の基本設定。プラグインは標準の `vim.pack` で管理 |
 | `peco/` | `~/.config/peco` | peco のキー割り当て |
 | `tigrc` | `~/.tigrc` | tig の表示と、rebase / fixup / ブランチ作成のキー割り当て |
 | `tmux.conf` | `~/.tmux.conf` | tmux の設定。プレフィックスは `Ctrl-T` |

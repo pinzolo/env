@@ -42,6 +42,6 @@ for file in zprofile zshrc; do
   link "zsh/$file" "$HOME/.config/zsh/.$file"
 done
 
-for dir in git peco; do
+for dir in git nvim peco; do
   link "$dir" "$HOME/.config/$dir"
 done
