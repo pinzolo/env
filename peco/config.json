@@ -2,7 +2,9 @@
   "Keymap": {
     "C-k": "peco.SelectUp",
     "C-j": "peco.SelectDown",
-    "C-c": "peco.Cancel"
+    "C-c": "peco.Cancel",
+    "C-Space": "peco.ToggleSelectionAndSelectNext",
+    "C-t": "peco.ToggleSelectionAndSelectNext"
   }
 }
 
