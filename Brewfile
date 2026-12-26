@@ -64,6 +64,8 @@ cask "iterm2"
 cask "karabiner-elements"
 # Android file transfer
 cask "openmtp"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
 # Team communication and collaboration software
 cask "slack"
 # Open-source code editor
