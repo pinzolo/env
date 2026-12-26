@@ -44,7 +44,6 @@ macOS (Apple Silicon) 用の個人設定ファイル（dotfiles）です。実�
 | ファイル | 内容 |
 |---|---|
 | `Makefile` / `deploy.sh` | リンクの作成 |
-| `scripts/create_chrome_lancher.sh` | プロファイルを分けた Google Chrome のランチャー（`.app`）を対話形式で作成 |
 
 ## 設定を変えるとき
 
