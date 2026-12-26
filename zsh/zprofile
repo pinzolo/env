@@ -1,4 +1,4 @@
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
-# Added by Toolbox App
-export PATH="$PATH:/Users/pinzolo/Library/Application Support/JetBrains/Toolbox/scripts"
+# シンボリックリンクの先（リポジトリの zsh/）にあるファイルを読み込む
+source ${${(%):-%x}:A:h}/jetbrains.zsh

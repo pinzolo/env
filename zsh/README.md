@@ -6,7 +6,8 @@
 |---|---|
 | `zshenv` | XDG の各ディレクトリと `ZDOTDIR` の設定 |
 | `zshrc` | 履歴、オプション、環境変数、mise / direnv / SDKMAN、各ファイルの読み込み |
-| `zprofile` | ログイン時の設定（Homebrew の環境変数、JetBrains Toolbox の `PATH`） |
+| `zprofile` | ログイン時の設定（Homebrew の環境変数、`jetbrains.zsh` の読み込み） |
+| `jetbrains.zsh` | JetBrains Toolbox の `PATH`（Toolbox がある Mac のみ） |
 | `completion.zsh` | 補完 |
 | `prompt.zsh` | プロンプト |
 | `aliases.zsh` | エイリアス |
