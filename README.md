@@ -52,7 +52,7 @@ macOS (Apple Silicon) 用の個人設定ファイル（dotfiles）です。実�
 | ファイル | 内容 |
 |---|---|
 | `Makefile` / `deploy.sh` | リンクの作成 |
-| `Brewfile` | Homebrew で入れるツールとアプリの一覧。更新は `brew bundle dump --force --formula --cask` |
+| `Brewfile` | どの Mac にも Homebrew で入れるツールとアプリの一覧。手で編集する（`brew bundle dump` で上書きすると、この一覧から外したものも戻る） |
 
 ## 設定を変えるとき
 

@@ -30,10 +30,6 @@ brew "mise"
 brew "neovim"
 # Simplistic interactive filtering tool
 brew "peco"
-# Login and retrieve AWS temporary credentials using a SAML IDP
-brew "saml2aws"
-# Editor of encrypted files
-brew "sops"
 # User interface to the TELNET protocol
 brew "telnet"
 # Text interface for Git repositories
@@ -58,20 +54,12 @@ cask "discord"
 cask "docker-desktop"
 # Client for the Dropbox cloud storage service
 cask "dropbox"
-# Collaborative team software
-cask "figma"
 # Monospaced Japanese programming font with emoji glyphs
 cask "font-cica"
 # Web browser
 cask "google-chrome"
-# Japanese input software
-cask "google-japanese-ime"
-# Markdown editor
-cask "inkdrop"
 # Terminal emulator as alternative to Apple's Terminal app
 cask "iterm2"
-# JetBrains tools manager
-cask "jetbrains-toolbox"
 # Keyboard customiser
 cask "karabiner-elements"
 # Android file transfer
@@ -80,5 +68,3 @@ cask "openmtp"
 cask "slack"
 # Open-source code editor
 cask "visual-studio-code"
-# Video communication and virtual meeting platform
-cask "zoom"
